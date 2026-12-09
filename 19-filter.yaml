@@ -18,9 +18,9 @@
     debug:
       msg: "Topics are: {{ topics | split(',') | trim }} "
 
-  # - name: convert list to string
-  #   debug:
-  #     msg: "Full name: {{ names | join(' ') }}"
+  - name: convert list to string
+    debug:
+      msg: "Full name: {{ names | join(' ') }}"
 
   # - name: convert to lower case
   #   debug:
