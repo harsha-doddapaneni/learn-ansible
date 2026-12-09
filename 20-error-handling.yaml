@@ -1,0 +1,16 @@
+- name: create user
+  hosts: frontend
+  become: yes
+  tasks:
+  - name: check user exist or not
+    ansible.builtin.command: id roboshop
+    register: user_output #here user_output is a variable that gets output from above command
+    ignore_errors: True
+
+  - name: print the user information
+    ansible.builtin.debug:
+      msg: "user info: {{ user_output }}"
+
+  - name: create user
+    ansible.builtin.command: useradd roboshop
+    when: user_output.rc != 0
