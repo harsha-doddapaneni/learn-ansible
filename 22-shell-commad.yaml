@@ -19,3 +19,8 @@
   - name: print files info
     debug:
       msg: "{{ files_output }}"
+
+#command module is used to run the commands in the remote server without shell features like pipe, redirection, etc
+#shell module is used to run the commands in the remote server with shell features like pipe, redirection, etc
+
+#command module is more secure than shell module. So, use command module whenever possible. Use shell module only when you need shell features like pipe, redirection, etc
