@@ -4,4 +4,4 @@
   tasks:
   - name: print greeting
     debug:
-      msg: "Hello {{ person_name }}"
+      msg: "Hello {{ name }}"
