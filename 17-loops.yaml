@@ -1,0 +1,17 @@
+- name: install packages
+  hosts: local
+  connection: local
+  become: yes
+  vars:
+    multi_packages:
+    - nginx
+    - mysql
+    - git
+    - net-tools
+    - htop
+  tasks:
+  - name: install packages
+    package:
+      name: "{{ item }}"
+      state: present
+    loop: "{{ multi_packages }}"
