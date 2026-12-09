@@ -1,6 +1,13 @@
+# - name: ping demo
+#   host: local
+#   connection: local
+#   tasks:
+#   - name: ping local
+#     ping:
+
 - name: ping demo
-  host: local
-  connection: local
-  tasks:
-  - name: ping local
+  hosts: local # target ansible server itself
+  connection: local # It will not expect credentials
+  tasks: # tasks == modules == collections
+  - name: ping localhost
     ping:
