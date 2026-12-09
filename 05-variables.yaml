@@ -4,7 +4,7 @@
   vars:
     course: "ansible"
     trainer: Sivakumar Reddy M
-    duration: 10 hrs
+    duration: 150 hrs
   tasks:
   - name: print the vars
     debug:
