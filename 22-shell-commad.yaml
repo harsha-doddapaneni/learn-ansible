@@ -1,0 +1,7 @@
+- name: shell vs command
+  hosts: local
+  connection: local
+  tasks:
+  - name: test the command module
+    ansible.builtin.command:
+      cmd: 
