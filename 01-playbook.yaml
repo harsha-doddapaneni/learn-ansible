@@ -1,5 +1,5 @@
 - name: ping demo
-  host: local
+  host: localhost
   connection: local
   tasks:
   - name: ping local
