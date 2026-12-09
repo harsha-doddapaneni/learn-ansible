@@ -1,0 +1,11 @@
+- name: install and start nginx
+  hosts: frontend
+  tasks:
+  - name: install and starting nginx
+    ansible.builtin.debug:
+      msg: installing nginx
+
+  - name: install nginx
+    ansible.builtin.package:
+      name: nginx
+      state: present
